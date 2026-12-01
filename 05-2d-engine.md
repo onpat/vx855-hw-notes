@@ -4,7 +4,7 @@ The 2D engine registers (`0x000`–`0x05C`, pattern RAM `0x100`–`0x1FF`) are
 described in OGPM Part I, "2D Engine Register Space". This chapter covers
 programming the engine directly through MMIO and the behaviour confirmed on
 hardware. Feeding the same register writes through the command regulator is
-described in Chapter 6 (planned).
+described in [Chapter 6](06-command-submission.md).
 
 All results in this chapter were checked by reading the destination back
 from VRAM and comparing every pixel with a software model, at 32, 16 and
@@ -27,7 +27,7 @@ The setup used before the first operation:
 
 - `SR3F[3:2] = 10b` (2D clock always on, [Chapter 1](01-device.md)).
 - `0x004`–`0x05C` written with zero.
-- The command regulator initialised as described in Chapter 6 (planned).
+- The command regulator initialised as described in [Chapter 6](06-command-submission.md).
 
 ### Common registers
 
